@@ -1,0 +1,5 @@
+{
+  "name": "Nirmal Dental Clinic",
+  "description": "Expert dental care in Lucknow by Dr. Pallavi Mittal. Specialized in RCT, Dental Implants, and Laser Dentistry with 20+ years of experience.",
+  "requestFramePermissions": ["geolocation", "camera", "microphone"]
+}

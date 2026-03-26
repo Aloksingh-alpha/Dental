@@ -1,0 +1,36 @@
+{
+  "entities": {
+    "VideoTestimonial": {
+      "title": "Video Testimonial",
+      "description": "A video testimonial from a patient.",
+      "type": "object",
+      "properties": {
+        "patientName": {
+          "type": "string",
+          "description": "Name of the patient."
+        },
+        "videoData": {
+          "type": "string",
+          "description": "Base64 encoded video data (limited to 1MB)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When the testimonial was recorded."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "approved"],
+          "description": "Approval status of the testimonial."
+        }
+      },
+      "required": ["patientName", "videoData", "createdAt", "status"]
+    }
+  },
+  "firestore": {
+    "videoTestimonials": {
+      "schema": "VideoTestimonial",
+      "description": "Collection of video testimonials."
+    }
+  }
+}
